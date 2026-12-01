@@ -103,3 +103,16 @@ Download the dataset, place `rideBookings.csv` in the same folder as the noteboo
 ## Author
 
 **[Vinod Badesha]**, [linkedin.com/in/vinod-badesha]
+
+
+## Business Implications
+
+Each point links a finding to an action. Because the dataset looks synthetic, treat these as what the analysis would suggest if the data were real.
+
+1. **Driver cancellations are the biggest loss.** 18% of bookings (27,000 rides) are cancelled by drivers, about 2.5 times the customer rate (7%). So the business should start with driver cancellations, not customer ones.
+2. **The fix is system-wide, not vehicle-specific.** Completion and cancellation rates are almost the same for every vehicle type (completion 61.4% to 62.6%). So the business should look at platform-level causes instead of targeting one vehicle type.
+3. **Driver-side reasons are worth checking.** Half of driver cancellations cite the customer (customer issue 25.3%, customer sick 25.0%) and 24.8% cite more than the permitted number of people. Reasons are self-reported, so the business should verify them, for example by showing the passenger limit at booking and recording cancellation reasons in more detail.
+4. **Customer cancellations often point back to the service.** 44.1% of customer cancellations cite the driver (not moving to pickup 22.2%, asked the customer to cancel 21.9%), and 22.5% cite a wrong address. So the business should track driver pickup behaviour, discourage drivers from asking riders to cancel, and add an address confirmation step.
+5. **Plan driver supply around two peaks.** Demand peaks at 10 am and 6 pm (12,397 bookings at 6 pm, about 9 times the busiest of the midnight-4 am hours). Completion doesn't drop at peak hours in this data, so the business should use the peaks for supply planning and incentives, not as an emergency.
+6. **Review the pricing logic.** Fare is unrelated to distance (correlation 0.0057), vehicle type or hour, and there is no peak-hour surcharge. In real data this would be a red flag to check, and a possible revenue opportunity at the 6 pm peak.
+7. **UPI is the main payment channel.** UPI is 45% of completed rides and cash 25%. So the business should keep UPI payments reliable, and handle cash settlement with drivers carefully.
