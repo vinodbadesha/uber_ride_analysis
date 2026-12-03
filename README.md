@@ -82,7 +82,7 @@ The only strong pattern in the data is demand by hour of day. Testing and report
 ├── ride_analysis.html      # Readable copy of the notebook
 ├── images/                 # Charts used in this README
 ├── README.md
-└── tableau/                # Dashboard
+└── uber_booking_analysis.twbx                # Dashboard
 ```
 
 ## How to Run
