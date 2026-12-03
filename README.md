@@ -2,7 +2,7 @@
 
 Exploratory data analysis of 150,000 ride bookings in Delhi/NCR (January to December 2024), built with Python (pandas, matplotlib). The project covers data cleaning and validation, booking outcomes, demand patterns, cancellations, revenue, payments and ratings.
 
-> **Status:** Analysis complete. A Tableau dashboard will be added.
+> **Status:** Analysis complete. A Tableau dashboard is ready!
 
 ## Objectives
 
@@ -14,10 +14,10 @@ Exploratory data analysis of 150,000 ride bookings in Delhi/NCR (January to Dece
 
 ## Dataset
 
-- **Source:** [add the dataset name and link]
+- **Source:** 🚗 Uber Ride Analytics Dataset 2024 | https://www.kaggle.com/datasets/yashdevladdha/uber-ride-analytics-dashboard?select=ncr_ride_bookings.csv
 - **Size:** 150,000 bookings, 21 raw columns (17 after cleaning)
 - **Period:** 1 Jan 2024 to 30 Dec 2024
-- **Note:** The data appears to be synthetic (round percentages, no ratings below 3.0, mostly flat patterns), so real-world effects shouldn't be expected. The file isn't included in this repository because of its size.
+- **Note:** The data appears to be synthetic (round percentages, no ratings below 3.0, mostly flat patterns), so real-world effects shouldn't be expected. 
 
 ## Tools
 
@@ -82,7 +82,7 @@ The only strong pattern in the data is demand by hour of day. Testing and report
 ├── ride_analysis.html      # Readable copy of the notebook
 ├── images/                 # Charts used in this README
 ├── README.md
-└── tableau/                # Dashboard (coming soon)
+└── tableau/                # Dashboard
 ```
 
 ## How to Run
