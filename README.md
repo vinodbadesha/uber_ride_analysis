@@ -2,7 +2,7 @@
 
 Exploratory data analysis of 150,000 ride bookings in Delhi/NCR (January to December 2024), built with Python (pandas, matplotlib). The project covers data cleaning and validation, booking outcomes, demand patterns, cancellations, revenue, payments and ratings.
 
-> **Status:** Analysis complete. A Tableau dashboard is ready!
+> **Status:** Analysis complete. **[View the live Tableau dashboard](https://public.tableau.com/app/profile/vinod.badesha/viz/uber_booking_analysis/UberDashboard)**
 
 ## Objectives
 
@@ -92,7 +92,7 @@ pip install pandas matplotlib jupyter
 jupyter notebook
 ```
 
-Download the dataset, place `rideBookings.csv` in the same folder as the notebook, and run all cells.
+The raw dataset is included as `ride_bookings_raw.csv` (the original Kaggle file `ncr_ride_bookings.csv`, renamed). Open `ride_analysis.ipynb` and run all cells; the notebook does the cleaning.
 
 ## Limitations
 
@@ -102,7 +102,7 @@ Download the dataset, place `rideBookings.csv` in the same folder as the noteboo
 
 ## Author
 
-**[Vinod Badesha]**, [linkedin.com/in/vinod-badesha]
+**Vinod Badesha** | [LinkedIn](https://linkedin.com/in/vinod-badesha)
 
 
 ## Business Implications
